@@ -51,12 +51,12 @@ Le due versioni sono firmate in modo diverso. Per passare dall'APK alla versione
 - **FT8**: decodifica ogni 15 secondi e QSO automatico come WSJT-X, trasmettendo dal telefono.
 - **Log** con export ADIF e **DX Cluster**: tocchi uno spot e la radio si sintonizza.
 - **Utility**:
-  - RTTY, NAVTEX e fax meteo DWD;
+  - RTTY, NAVTEX, fax meteo DWD e SSTV;
   - calendario dei contest;
   - radiofari NCDXF.
 - **Accensione e standby** della radio da remoto.
 
-### In arrivo con la 2.1 (in prova)
+### Novità della 2.1
 
 - **SSTV** a colori.
 - **Fax meteo automatico**: aspetta il segnale di inizio, poi salva la carta nella Galleria.
